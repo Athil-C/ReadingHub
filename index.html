@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Witness the digital transformation of DHIC Reading Hub. Access the digital library and explore classical manuscripts and modern publications.">
+  <title>DHIC Reading Hub - Digital Inauguration</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- ================= INAUGURATION VIEW ================= -->
+  <main id="inauguration-view" class="view-section active">
+    <!-- Background subtle texture/grids -->
+    <div class="bg-decorative">
+      <div class="grid-overlay"></div>
+      <div class="radial-gradient"></div>
+    </div>
+
+    <!-- Top Left Brand Identity -->
+    <header class="brand-header">
+      <div class="logo">
+        <span class="logo-text">DH</span>
+        <span class="logo-dot"></span>
+      </div>
+      <div class="brand-text-container">
+        <div class="brand-title">DHIC READING HUB</div>
+        <div class="brand-subtitle">DIGITAL KNOWLEDGE INFRASTRUCTURE</div>
+      </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <section class="inauguration-grid">
+      <!-- Left Content Area -->
+      <div class="content-left">
+        <span class="inauguration-badge">DIGITAL LIBRARY INAUGURATION</span>
+
+        <h1 class="main-headline">
+          <span>Official</span>
+          <span>Launching</span>
+          <span>Ceremony</span>
+        </h1>
+
+        <p class="subheadline">
+          Witness the digital transformation of DHIC Reading Hub, officially inaugurated by:
+        </p>
+
+        <!-- Inaugurator Card -->
+        <div class="inaugurator-card">
+          <div class="card-border"></div>
+          <div class="card-icon-container">
+            <svg class="check-badge-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="10" fill="#E0F2FE" />
+              <path d="M8.5 12.5L10.5 14.5L15.5 9.5" stroke="#14B8A6" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="card-info">
+            <h3 class="inaugurator-name">Sayyid Ali Ba'alwi Nadwi Thangal</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Content Area (Portrait Frame) -->
+      <div class="content-right">
+        <div class="portrait-outer-frame">
+          <div class="portrait-inner-frame">
+            <img src="sayyid_aslam.jpeg" alt="Sayyid Ali Ba'alwi Nadwi Thangal" class="inaugurator-photo">
+
+            <!-- Bottom Overlay badge -->
+            <div class="official-badge">
+              <svg class="badge-check" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" fill="#14B8A6" />
+                <path d="M8.5 12.5L10.5 14.5L15.5 9.5" stroke="white" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span>OFFICIAL INAUGURATOR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Section Call to Action -->
+    <section class="cta-section">
+      <span class="cta-label">PROCEED TO THE READING INTERFACE</span>
+
+      <button id="launch-btn" class="primary-cta-btn">
+        <span>Explore Hub</span>
+        <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <!-- Trust Badges -->
+      <div class="trust-badges">
+        <div class="trust-badge">
+          <span class="badge-icon">📚</span>
+          <span>VAST COLLECTION</span>
+        </div>
+        <div class="trust-badge">
+          <span class="badge-icon">🔒</span>
+          <span>SECURE ACCESS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="inauguration-footer">
+      <p>© 2026 DHIC READING HUB · DIGITAL KNOWLEDGE INFRASTRUCTURE</p>
+    </footer>
+  </main>
+
+
+  <!-- ================= TRANSITION & LOADING SCREEN ================= -->
+  <div id="transition-overlay" class="transition-container hidden">
+    <!-- Calligraphy State -->
+    <div id="calligraphy-step" class="calligraphy-wrapper">
+      <div class="calligraphy-text" lang="ar">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+    </div>
+
+    <!-- Loading State -->
+    <div id="loading-step" class="loading-wrapper hidden">
+      <!-- Particle Canvas -->
+      <canvas id="confetti-canvas"></canvas>
+
+      <div class="loading-card">
+        <!-- Logo -->
+        <div class="loading-logo logo">
+          <span class="logo-text">DH</span>
+          <span class="logo-dot"></span>
+        </div>
+
+        <h2 class="loading-title">DHIC Reading Hub is Loading</h2>
+        <p class="loading-subtitle">Preparing your digital ecosystem...</p>
+
+        <!-- Progress Bar container -->
+        <div class="progress-container">
+          <div id="progress-bar-fill" class="progress-fill"></div>
+        </div>
+
+        <!-- Progress Percentage -->
+        <div id="progress-percentage" class="percentage-display">0%</div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ================= READING HUB INTERFACE (DASHBOARD) ================= -->
+  <div id="dashboard-view" class="view-section hidden">
+    <!-- Navbar -->
+    <nav class="dashboard-nav">
+      <div class="nav-left">
+        <div class="logo">
+          <span class="logo-text">DH</span>
+          <span class="logo-dot"></span>
+        </div>
+        <span class="nav-title">DHIC Reading Hub</span>
+      </div>
+
+      <!-- Tabs / Navigation -->
+      <div class="nav-links">
+        <button class="nav-tab active" data-tab="explore">Explore Library</button>
+        <button class="nav-tab" data-tab="bookshelf">
+          My Bookshelf <span id="bookshelf-count" class="pill-badge">0</span>
+        </button>
+        <button class="nav-tab" data-tab="manuscripts">Rare Manuscripts</button>
+      </div>
+
+      <!-- Right Side Options (Theme Toggle & User Profile) -->
+      <div class="nav-right">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <div class="user-profile">
+          <div class="avatar">R</div>
+          <span class="user-name">Reader Mode</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Dashboard Layout -->
+    <div class="dashboard-container">
+
+      <!-- Welcome Banner Section -->
+      <header class="dashboard-header-banner">
+        <div class="banner-content">
+          <h1>Welcome to the Digital Reading Hub</h1>
+          <p>Access specialized digital research archives, classical manuscript catalogues, and translations curated for
+            Darul Hasanath Islamic College.</p>
+        </div>
+
+        <!-- Search and Filter Bar -->
+        <div class="search-wrapper">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="library-search" placeholder="Search by title, author, category or keywords...">
+            <button id="search-clear-btn" class="clear-btn hidden">&times;</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Library Stats -->
+      <section class="stats-row">
+        <div class="stat-card">
+          <span class="stat-icon">📚</span>
+          <div class="stat-info">
+            <span class="stat-value">12,450+</span>
+            <span class="stat-label">Digital Volumes</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">📜</span>
+          <div class="stat-info">
+            <span class="stat-value">850+</span>
+            <span class="stat-label">Rare Manuscripts</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🎓</span>
+          <div class="stat-info">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Open Academic Access</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">🔒</span>
+          <div class="stat-info">
+            <span class="stat-value">Secure</span>
+            <span class="stat-label">Reading Sessions</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Category Filters -->
+      <section class="category-filters">
+        <button class="filter-pill active" data-category="all">All Disciplines</button>
+        <button class="filter-pill" data-category="quran">Quranic Studies & Tafseer</button>
+        <button class="filter-pill" data-category="hadith">Hadith Methodology</button>
+        <button class="filter-pill" data-category="jurisprudence">Islamic Fiqh</button>
+        <button class="filter-pill" data-category="history">Islamic History</button>
+        <button class="filter-pill" data-category="literature">Arabic Literature</button>
+      </section>
+
+      <!-- Main Library Grid (dynamic contents) -->
+      <main class="library-grid-container">
+        <h2 id="grid-section-title" class="section-title">All Catalogued Works</h2>
+        <div id="books-grid" class="books-grid">
+          <!-- Dynamically populated books will render here -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" class="empty-state-container hidden">
+          <span class="empty-icon">🔍</span>
+          <h3>No books found</h3>
+          <p>We couldn't find any catalogued works matching your search criteria. Try adjusting your query.</p>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+  <!-- ================= BOOK READER VIEW MODAL ================= -->
+  <div id="reader-modal" class="reader-modal hidden">
+    <div class="reader-overlay"></div>
+    <div class="reader-content-box">
+      <!-- Reader Header -->
+      <header class="reader-header">
+        <div class="reader-header-left">
+          <span class="reader-category-tag" id="reader-tag">QURANIC STUDIES</span>
+          <h2 class="reader-book-title" id="reader-title">Tafsir al-Jalalayn</h2>
+          <p class="reader-book-author" id="reader-author">Jalal al-Din al-Mahalli & Jalal al-Din al-Suyuti</p>
+        </div>
+        <div class="reader-header-right">
+          <!-- Text-to-Speech Button -->
+          <button id="tts-toggle" class="action-btn" title="Read Aloud">
+            <span class="tts-icon-play">🔊 Play Audio</span>
+            <span class="tts-icon-stop hidden">⏹️ Stop Audio</span>
+          </button>
+          <!-- Font size controller -->
+          <div class="font-size-controls">
+            <button id="font-dec" class="font-btn" title="Decrease font size">A-</button>
+            <button id="font-inc" class="font-btn" title="Increase font size">A+</button>
+          </div>
+          <!-- Close button -->
+          <button id="close-reader" class="close-btn" aria-label="Close Reader">&times;</button>
+        </div>
+      </header>
+
+      <!-- Reader Scroll Progress -->
+      <div class="reader-progress-track">
+        <div id="reader-progress-bar" class="reader-progress-bar"></div>
+      </div>
+
+      <!-- Reader Text Container -->
+      <div class="reader-body" id="reader-body-content">
+        <!-- Chapters loaded dynamically -->
+      </div>
+
+      <!-- Reader Footer -->
+      <footer class="reader-footer">
+        <div class="reader-footer-info">
+          <span>DHIC Reading Hub Digital Edition · Open access catalog</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="index.js"></script>
+</body>
+
+</html>
