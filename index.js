@@ -341,7 +341,7 @@ function fadeOutTransition() {
   transitionOverlay.style.opacity = '0';
 
   setTimeout(() => {
-    window.location.href = "http://192.168.1.200:5000";
+    window.location.href = "http://192.168.1.200:5000/launcher.html";
   }, TRANSITION_TIMES.fadeOutSpeed);
 }
 
